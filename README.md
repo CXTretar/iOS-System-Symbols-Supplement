@@ -8,7 +8,7 @@ Thanks to [Zuikyo](https://github.com/Zuikyo).
 ## Download
 [百度网盘](https://pan.baidu.com/s/1dv_v7Jz3vgTq9GcwKzkLvA?pwd=sbf3) 提取码: sbf3
 
-[iOS system symbol files(27.0-27.2.1)](https://drive.google.com/drive/folders/1UykPlExACKQziaoE0Jy6ZMuFsZyYPy19?usp=drive_link)
+[iOS system symbol files(27.0-27.3.1)](https://drive.google.com/drive/folders/1UykPlExACKQziaoE0Jy6ZMuFsZyYPy19?usp=drive_link)
 
 [iOS system symbol files(26.6-26.7)](https://drive.google.com/drive/folders/13zQwjRGlVc_2O08XFNyzSB9a66hN3c1x?usp=sharing)
 
@@ -46,6 +46,8 @@ Thanks to [Zuikyo](https://github.com/Zuikyo).
 ### 27.x Symbols List
 | OS Version        | Collected Architecture | Description     |
 |:-----------------:|:----------------------:|:---------------:|
+| 27.3.1 (24C101)   | arm64e                 |                 |
+| 27.3 (24C69)      | arm64e                 |                 |
 | 27.2.1 (24B156)   | arm64e                 |                 |
 | 27.2.1 (24B91034) | arm64e                 |                 |
 | 27.2 (24B119)     | arm64e                 |                 |
